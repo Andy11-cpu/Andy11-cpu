@@ -4,7 +4,7 @@
 
 I build financial systems where software can act on money, data, or infrastructure, and where authority, evidence, and financial semantics matter as much as model capability.
 
-My background spans an MBA from NYU Stern, structured credit, financial-crime investigations, private-equity underwriting, and founder-led enterprise work. Before this current technical work, I founded and exited an enterprise compliance business, including an IP sale to Google and a separate sale of the operating company.
+My background spans an MBA from NYU Stern, structured credit, financial-crime investigations, private-equity underwriting, and founder-led enterprise work. Before this current technical work, I founded and exited an enterprise compliance business, including an IP sale and a separate sale of the operating company.
 
 ## My role
 

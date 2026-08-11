@@ -2,16 +2,20 @@
 
 **Financial systems | Agentic infrastructure | Quantitative research**
 
-I work at the intersection of finance, software, and applied AI. My recent work has focused on systems where technical correctness has economic consequences: financial data, agent authorization, forecasting, research reproducibility, and the controls required when software is allowed to act rather than merely advise.
+I build financial systems and the controls that let software act on money safely: agent authorization, consented financial data, cash-flow forecasting, and quantitative research infrastructure.
 
-My background includes an MBA from NYU Stern, structured credit, financial crime investigations, private equity underwriting, and founder-led enterprise work. I use that operating context to frame technical problems in terms of incentives, risk, evidence, and measurable outcomes rather than features alone.
+My background spans an MBA from NYU Stern, structured credit, financial-crime investigations, private-equity underwriting, and founder-led enterprise work. That operating context is useful because many expensive software failures in finance are semantic or authority failures before they are computational ones.
+
+## My role
+
+Across the systems below, I work as founder and technical product lead. I define product direction, architecture constraints, acceptance criteria, and release decisions, and I review implementation at the source, test, and system-evidence level. Development uses AI-assisted engineering tools under my direction; the decisions and boundaries documented in these case studies are ones I own and can defend technically.
 
 ## Selected technical work
 
 ### [BoxFetch](https://github.com/Andy11-cpu/boxfetch-case-study)
 **Controlled execution infrastructure for AI agents**
 
-A system for giving software agents useful capabilities without giving them unbounded authority. The architecture combines MCP, OAuth 2.0 and PKCE, scoped permissions, purchase entitlements, human approval, idempotent state transitions, audit evidence, and a constrained execution runtime.
+A system for giving software agents useful capabilities without giving them unbounded authority. The architecture combines MCP, OAuth 2.0 and PKCE, scoped permissions, purchase entitlements, spending controls, digest-bound human approval, idempotent state transitions, audit evidence, and a constrained execution runtime.
 
 **Focus:** agent authorization, secure execution, transaction controls, human-in-the-loop decisions, PostgreSQL, TypeScript, Next.js.
 
@@ -36,19 +40,14 @@ A provider-neutral architecture for consented financial data with REST and MCP i
 
 **Focus:** financial data contracts, consent, provenance, MCP, REST, PostgreSQL, TypeScript.
 
-## How I approach systems
+## Working principles
 
-I tend to work from a few durable principles:
-
-- **Economic meaning before interface convenience.** A technically valid number is still wrong if the financial semantics are wrong.
-- **Authority should be explicit.** Systems that can spend, mutate, approve, or disclose need narrower permissions than systems that can read.
-- **Evidence should survive the result.** Important outputs should be traceable to the data, policy, model, or approval that produced them.
-- **Missing is not zero.** Unknown, unavailable, unsupported, stale, and genuinely zero observations should not collapse into one state.
-- **Research must be allowed to fail.** A rejected hypothesis is useful if the experiment was causal, reproducible, and honestly specified.
-- **Production claims require production evidence.** Development, synthetic, sandbox, and live evidence are different classes of proof.
+- **Financial semantics before convenience.** A technically valid number is still wrong if its economic meaning is wrong.
+- **Authority must be explicit.** Reading, spending, mutating, approving, and deleting are different powers and should be modeled that way.
+- **Evidence classes should not collapse.** Synthetic, sandbox, offline, live, and production evidence support different claims.
 
 ## Portfolio boundary
 
-The production and research repositories behind these projects remain private. The public repositories linked above are deliberately sanitized architecture case studies. They document system design, technical decisions, validation methods, and current limitations without publishing proprietary source code, credentials, customer data, internal runbooks, or security-sensitive implementation detail.
+The production and research repositories behind these projects remain private. The public repositories linked above are sanitized architecture case studies. They document system design, technical decisions, validation methods, corrections, and current limitations without publishing proprietary source code, credentials, customer data, internal runbooks, or security-sensitive implementation detail.
 
-The objective is simple: make the work inspectable without pretending that disclosure is the same thing as rigor.
+The intent is to make the reasoning and evidence inspectable even where the code is not.

@@ -27,11 +27,11 @@ Monaith models accounts, transfers, repayments, recurring behavior, and cash flo
 **Focus:** financial graphs, transaction reasoning, probabilistic forecasting, Plaid, PostgreSQL, TypeScript, Python model workers.
 
 ### [SHARK](https://github.com/Andy11-cpu/shark-case-study)
-**Causal, reproducible quantitative research infrastructure**
+**Scientific quantitative research infrastructure**
 
-SHARK is a short-horizon quantitative research laboratory built around point-in-time information boundaries, immutable acquisition evidence, canonical PostgreSQL memory, bounded historical views, and explicit rejection of hypotheses that fail frozen tests.
+SHARK is a short-horizon research laboratory designed to discover and falsify market effects under point-in-time information boundaries. It combines immutable evidence, canonical PostgreSQL memory, typed OCaml research, hostile methodological testing, and structured scientific memory that keeps machine results, scientist conclusions, and spent evidence distinct. Established quantitative finance, mathematics, statistics, and mathematical physics are treated as prior art and adversarial baselines; candidate combinations advance only when they add residual structure beyond simpler explanations.
 
-**Focus:** OCaml, PostgreSQL, intraday market data, experimental design, numerical research, reproducibility.
+**Focus:** OCaml, PostgreSQL, intraday market data, experimental design, scientific memory, numerical research, reproducibility.
 
 ### [PIASSES](https://github.com/Andy11-cpu/piasses-case-study)
 **Institution-oriented financial data infrastructure**

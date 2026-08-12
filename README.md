@@ -29,9 +29,7 @@ Monaith models accounts, transfers, repayments, recurring behavior, and cash flo
 ### [SHARK](https://github.com/Andy11-cpu/shark-case-study)
 **Scientific quantitative research infrastructure**
 
-SHARK is a short-horizon research laboratory designed to discover, falsify, and preserve the scientific record of market effects under point-in-time information boundaries. It combines immutable acquisition evidence, canonical PostgreSQL memory, typed OCaml research, hostile methodological testing, and machine-verified scientific lifecycle controls so failed, narrowed, and surviving hypotheses remain distinguishable over time.
-
-The research programme is cumulative: established quantitative finance, mathematics, statistics, and mathematical physics are treated as prior art and adversarial baselines, while new combinations are tested only for residual structure that survives simpler explanations and independent evidence.
+SHARK is a short-horizon research laboratory designed to discover and falsify market effects under point-in-time information boundaries. It combines immutable evidence, canonical PostgreSQL memory, typed OCaml research, hostile methodological testing, and structured scientific memory that keeps machine results, scientist conclusions, and spent evidence distinct. Established quantitative finance, mathematics, statistics, and mathematical physics are treated as prior art and adversarial baselines; candidate combinations advance only when they add residual structure beyond simpler explanations.
 
 **Focus:** OCaml, PostgreSQL, intraday market data, experimental design, scientific memory, numerical research, reproducibility.
 

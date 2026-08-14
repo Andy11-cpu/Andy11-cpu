@@ -6,9 +6,6 @@ I build financial systems where software can act on money, data, or infrastructu
 
 My background spans an MBA from NYU Stern, structured credit, financial-crime investigations, private-equity underwriting, and founder-led enterprise work. Before this current technical work, I founded and exited an enterprise compliance business, including an IP sale and a separate sale of the operating company.
 
-## My role
-
-Across the systems below, I work as founder and technical product lead. I set product direction, architecture constraints, acceptance criteria, and release decisions, and I review implementation at the source, test, and system-evidence level. AI-assisted engineering tools are part of the build workflow; technical direction and acceptance remain mine.
 
 ## Selected technical work
 

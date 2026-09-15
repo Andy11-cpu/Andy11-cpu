@@ -10,7 +10,7 @@ My background spans an MBA from NYU Stern, structured credit, financial-crime in
 
 ## Selected systems work
 
-### [Agent Authorization & Controlled Execution](https://github.com/Andy11-cpu/boxfetch-case-study)
+### [Agent Authorization & Controlled Execution](https://github.com/Andy11-cpu/agent-authorization-case-study)
 **Authorization, approval, capability isolation, economic controls, reconciliation, and auditability for AI agents**
 
 Designed a controlled-execution architecture for software agents operating across consequential actions. The system combines MCP, OAuth 2.0 and PKCE, scoped permissions, acquisition entitlements, spending controls, digest-bound human approval, idempotent state transitions, signed runtime distribution, audit evidence, and a constrained execution runtime.
@@ -19,7 +19,7 @@ Designed a controlled-execution architecture for software agents operating acros
 
 **Focus:** agent authorization, secure execution, transaction controls, human-in-the-loop decisions, PostgreSQL, TypeScript, Next.js.
 
-### [Financial Graph Forecasting](https://github.com/Andy11-cpu/monaith-case-study)
+### [Financial Graph Forecasting](https://github.com/Andy11-cpu/financial-graph-forecasting-case-study)
 **Temporal financial graphs and probabilistic cash-flow forecasting over linked-account systems**
 
 Built a financial-graph representation of accounts, transfers, repayments, recurring behavior, and cash flow. The forecasting architecture separates deterministic known obligations from learned residual uncertainty and preserves a clear boundary between observed facts, model outputs, and real-world reliability claims.
@@ -28,7 +28,7 @@ Built a financial-graph representation of accounts, transfers, repayments, recur
 
 **Focus:** financial graphs, transaction reasoning, probabilistic forecasting, Plaid, PostgreSQL, TypeScript, Python model workers.
 
-### [Market Model Evaluation Harness](https://github.com/Andy11-cpu/shark-case-study)
+### [Market Model Evaluation Harness](https://github.com/Andy11-cpu/market-model-evaluation-case-study)
 **Scientific quantitative research infrastructure and adversarial model evaluation**
 
 Built a short-horizon research laboratory designed to discover and falsify market effects under point-in-time information boundaries. It combines immutable evidence, canonical PostgreSQL memory, typed OCaml research, hostile methodological testing, deterministic scientific memory, and explicit evidence-exposure rules.
@@ -39,7 +39,7 @@ The programme has progressed into prospectively registered statistical-methodolo
 
 **Focus:** OCaml, PostgreSQL, intraday market data, experimental design, econometrics, scientific memory, numerical research, reproducibility.
 
-### [Consented Financial Data Infrastructure](https://github.com/Andy11-cpu/piasses-case-study)
+### [Consented Financial Data Infrastructure](https://github.com/Andy11-cpu/financial-data-consent-case-study)
 **Consent, provenance, canonical financial semantics, and institution-neutral interfaces**
 
 Designed a provider-neutral financial-data architecture with REST and MCP interfaces over one application core. It emphasizes exact money representation, provenance, explicit absence semantics, durable consent state, idempotency, auditable authorization, deterministic financial intelligence, and replaceable institution adapters.

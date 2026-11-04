@@ -1,6 +1,3 @@
-# Andy Shah
-
-**AI financial systems | Agentic infrastructure | Quantitative research · NYU Stern MBA · previously founded and exited an enterprise compliance business**
 
 I build and evaluate financial systems where software can act on money, data, or infrastructure, and where authority, evidence, and financial semantics matter as much as model capability.
 
